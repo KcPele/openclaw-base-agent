@@ -1,0 +1,13 @@
+# Base Agent Skill for OpenClaw
+
+node_modules/
+dist/
+.env
+.env.local
+*.log
+.DS_Store
+coverage/
+.vscode/
+.idea/
+wallet-data/
+*.wallet

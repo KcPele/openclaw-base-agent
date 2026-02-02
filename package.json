@@ -1,0 +1,41 @@
+{
+  "name": "openclaw-base-agent",
+  "version": "1.0.0",
+  "description": "Autonomous OpenClaw agent for Base blockchain transactions",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "test": "vitest",
+    "test:wallet": "tsx scripts/test-wallet.ts",
+    "start": "node dist/index.js",
+    "lint": "eslint src/**/*.ts",
+    "format": "prettier --write src/**/*.ts"
+  },
+  "keywords": [
+    "openclaw",
+    "base",
+    "blockchain",
+    "ai-agent",
+    "defi",
+    "ethereum"
+  ],
+  "author": "Kcpele",
+  "license": "MIT",
+  "dependencies": {
+    "@coinbase/cdp-agentkit-core": "^0.1.0",
+    "@coinbase/cdp-langchain": "^0.1.0",
+    "viem": "^2.0.0",
+    "ethers": "^6.0.0",
+    "dotenv": "^16.0.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0",
+    "tsx": "^4.0.0",
+    "vitest": "^1.0.0",
+    "eslint": "^8.0.0",
+    "prettier": "^3.0.0"
+  }
+}
